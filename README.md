@@ -109,6 +109,8 @@ When prompted for the password, enter an incorrect password to generate a failed
 The detection system tracks failed attempts from the same source IP. 5 failed attempts within 60 seconds trigger a potential brute-force alert.
 The alert is displayed in the Kali terminal and saved to alerts.txt
 
+---
+## Work flow
 
 ```text
 Linux Authentication Logs
@@ -132,3 +134,13 @@ Linux Authentication Logs
 
                  main.py
         coordinates the modules
+```
+---
+## Contributors
+
+This project was developed as a group project by:
+
+-ASEEL KHALID 
+-DANIA TARIQ 
+-SALMA AHMED 
+-REEM MOHAMMED 
