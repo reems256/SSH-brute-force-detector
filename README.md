@@ -11,6 +11,21 @@ The system was developed and tested using two virtual machines:
 
 ---
 
+## Module Description
+
+- **`reader.py`** — Reads SSH authentication log entries in real time and provides the log data to the detection pipeline.
+
+- **`parser.py`** — Processes failed SSH authentication entries and extracts relevant information such as the source IP address and timestamp.
+
+- **`detector.py`** — Tracks failed login attempts by source IP address, maintains the 60-second time window, and determines when the 5-attempt threshold for a potential brute-force attack has been reached.
+
+- **`alert.py`** — Generates alerts when a potential brute-force attack is detected, displays the alert in the terminal, records it in `alerts.txt`, and maintains information about suspicious IP addresses.
+
+- **`main.py`** — Coordinates the different modules and runs the overall SSH brute-force detection system.
+
+
+---
+
 ## Overview
 
 SSH brute-force attacks attempt to gain unauthorized access by repeatedly guessing login credentials.
